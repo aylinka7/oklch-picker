@@ -108,14 +108,6 @@ useEffect(() => {
 
 ---
 
-## Known limitations / what would be next
-
-- **No undo history** — moving a slider can't be undone (except via browser back, which only works because we use `replaceState` rather than `pushState`)
-- **Chroma capped at 0.4** — covers ~99% of real colors but values above 0.4 (which exist in theory) are silently clamped
-- **No gamut mapping** — when a color is out of gamut, we show the clamped fallback but don't offer "find the nearest in-gamut color" functionality
-- **No color history / palette** — useful for comparing options but out of scope for the assignment
-
----
 
 ## Tools used
 
